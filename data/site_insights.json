@@ -1,36 +1,36 @@
 {
   "site_title": "Movie Scene Battles",
   "site_url": "https://moviescenebattles.blogspot.com",
-  "generated_from_posts": 325,
-  "as_of": "2026-09-03",
+  "generated_from_posts": 379,
+  "as_of": "2026-12-03",
   "first_battle_at": "2025-04-13",
   "retirement_wins": 7,
   "summary": {
-    "battles": 319,
-    "decided_battles": 318,
+    "battles": 370,
+    "decided_battles": 369,
     "pending_battles": 1,
-    "defenses": 308,
-    "fresh_matchups": 10,
-    "upsets": 133,
-    "upset_rate": 43.2,
-    "unique_scenes": 332,
-    "unique_movies": 303,
-    "reigns": 143,
-    "finished_reigns": 142,
-    "retired_scenes": 9,
-    "average_reign_wins": 2.23,
+    "defenses": 358,
+    "fresh_matchups": 11,
+    "upsets": 158,
+    "upset_rate": 44.1,
+    "unique_scenes": 385,
+    "unique_movies": 347,
+    "reigns": 169,
+    "finished_reigns": 168,
+    "retired_scenes": 10,
+    "average_reign_wins": 2.18,
     "median_reign_wins": 2,
-    "average_words_per_battle": 109.15,
-    "days_active": 509
+    "average_words_per_battle": 106.65,
+    "days_active": 600
   },
   "data_quality": {
-    "posts_total": 325,
-    "battle_posts": 319,
-    "non_battle_posts": 6,
-    "winners_inferred": 318,
+    "posts_total": 379,
+    "battle_posts": 370,
+    "non_battle_posts": 9,
+    "winners_inferred": 369,
     "winner_inference_rate": 99.7,
-    "win_counter_checks": 309,
-    "win_counter_agreement": 308,
+    "win_counter_checks": 359,
+    "win_counter_agreement": 358,
     "win_counter_agreement_rate": 99.7,
     "movies_without_label_year": 0,
     "name_drift": [
@@ -61,6 +61,13 @@
         "movie": "Waiting for Guffman",
         "date": "2026-02-02",
         "url": "https://moviescenebattles.blogspot.com/2026/02/the-albertsons-audition-vs-remodel.html"
+      },
+      {
+        "from": "The Tsunami",
+        "to": "The Tsumami",
+        "movie": "The Impossible",
+        "date": "2026-10-30",
+        "url": "https://moviescenebattles.blogspot.com/2026/10/the-tsunami-vs-gotcha.html"
       }
     ],
     "win_counter_mismatches": [
@@ -84,43 +91,49 @@
       "Scream 1996"
     ],
     "hall_of_fame_label_count": 9,
-    "retired_reigns_found": 9,
-    "hall_of_fame_matches_page": true
+    "retired_reigns_found": 10,
+    "hall_of_fame_matches_page": false
   },
   "head_to_head": {
-    "title": "Slaps vs. The Bear",
-    "url": "https://moviescenebattles.blogspot.com/2026/09/slaps-vs-bear.html",
-    "published_at": "2026-09-03",
+    "title": "Do Not Go Gentle vs. The Tale of Krampus",
+    "url": "https://moviescenebattles.blogspot.com/2026/12/do-not-go-gentle-vs-tale-of-krampus.html",
+    "published_at": "2026-12-03",
     "battle_type": "defense",
-    "champion": "Slaps",
-    "champion_movie": "Vivacious Lady",
-    "champion_movie_year": 1938,
-    "champion_wins": 1,
-    "challenger": "The Bear",
-    "challenger_movie": "Annihilation",
-    "challenger_movie_year": 2018,
+    "champion": "Do Not Go Gentle",
+    "champion_movie": "Interstellar",
+    "champion_movie_year": 2014,
+    "champion_wins": 2,
+    "challenger": "The Tale of Krampus",
+    "challenger_movie": "Krampus",
+    "challenger_movie_year": 2015,
     "decided": false,
-    "wins_to_retire": 6
+    "wins_to_retire": 5
   },
   "current_reign": {
-    "scene": "Slaps",
-    "movie": "Vivacious Lady",
-    "movie_year": 1938,
-    "wins": 1,
+    "scene": "Do Not Go Gentle",
+    "movie": "Interstellar",
+    "movie_year": 2014,
+    "wins": 2,
     "status": "reigning",
-    "started_at": "2026-09-02",
+    "started_at": "2026-12-01",
     "ended_at": null,
     "days_on_top": 0,
     "dethroned_by": null,
     "defeated": [
       {
-        "scene": "Blood Test",
-        "movie": "The Thing",
-        "date": "2026-09-02",
-        "url": "https://moviescenebattles.blogspot.com/2026/09/blood-test-vs-slaps.html"
+        "scene": "That's How You Know",
+        "movie": "Enchanted",
+        "date": "2026-12-01",
+        "url": "https://moviescenebattles.blogspot.com/2026/12/thats-how-you-know-vs-do-not-go-gentle.html"
+      },
+      {
+        "scene": "Nasty Little Face",
+        "movie": "The Man Who Came to Dinner",
+        "date": "2026-12-02",
+        "url": "https://moviescenebattles.blogspot.com/2026/12/do-not-go-gentle-vs-nasty-little-face.html"
       }
     ],
-    "first_battle_url": "https://moviescenebattles.blogspot.com/2026/09/slaps-vs-bear.html"
+    "first_battle_url": "https://moviescenebattles.blogspot.com/2026/12/do-not-go-gentle-vs-nasty-little-face.html"
   },
   "hall_of_fame": [
     {
@@ -626,6 +639,62 @@
         }
       ],
       "first_battle_url": "https://moviescenebattles.blogspot.com/2026/08/flames-on-side-of-my-face-vs-knuckle.html"
+    },
+    {
+      "scene": "I Lied to You",
+      "movie": "Sinners",
+      "movie_year": 2025,
+      "wins": 7,
+      "status": "retired",
+      "started_at": "2026-09-30",
+      "ended_at": "2026-10-08",
+      "days_on_top": 8,
+      "dethroned_by": null,
+      "defeated": [
+        {
+          "scene": "Somewhere I Don't Belong",
+          "movie": "Eternal Sunshine of the Spotless Mind",
+          "date": "2026-09-30",
+          "url": "https://moviescenebattles.blogspot.com/2026/09/somewhere-i-dont-belong-vs-i-lied-to-you.html"
+        },
+        {
+          "scene": "Baraka Battle",
+          "movie": "Mortal Kombat II",
+          "date": "2026-10-01",
+          "url": "https://moviescenebattles.blogspot.com/2026/10/i-lied-to-you-vs-baraka-battle.html"
+        },
+        {
+          "scene": "Unlucky Licker",
+          "movie": "Resident Evil: Welcome to Raccoon City",
+          "date": "2026-10-05",
+          "url": "https://moviescenebattles.blogspot.com/2026/10/i-lied-to-you-vs-unlucky-licker.html"
+        },
+        {
+          "scene": "Mud Monster",
+          "movie": "The Brothers Grimm",
+          "date": "2026-10-05",
+          "url": "https://moviescenebattles.blogspot.com/2026/10/i-lied-to-you-vs-mud-monster.html"
+        },
+        {
+          "scene": "Horse Power",
+          "movie": "Venom: The Last Dance",
+          "date": "2026-10-06",
+          "url": "https://moviescenebattles.blogspot.com/2026/10/i-lied-to-you-vs-horse-power.html"
+        },
+        {
+          "scene": "Jammed Radar",
+          "movie": "Spaceballs",
+          "date": "2026-10-07",
+          "url": "https://moviescenebattles.blogspot.com/2026/10/i-lied-to-you-vs-jammed-radar.html"
+        },
+        {
+          "scene": "One Day More",
+          "movie": "Les Miserables",
+          "date": "2026-10-08",
+          "url": "https://moviescenebattles.blogspot.com/2026/10/i-lied-to-you-vs-one-day-more.html"
+        }
+      ],
+      "first_battle_url": "https://moviescenebattles.blogspot.com/2026/10/i-lied-to-you-vs-baraka-battle.html"
     }
   ],
   "longest_reigns": [
@@ -1134,6 +1203,62 @@
       "first_battle_url": "https://moviescenebattles.blogspot.com/2026/04/the-rex-escapes-vs-martian-bedroom.html"
     },
     {
+      "scene": "I Lied to You",
+      "movie": "Sinners",
+      "movie_year": 2025,
+      "wins": 7,
+      "status": "retired",
+      "started_at": "2026-09-30",
+      "ended_at": "2026-10-08",
+      "days_on_top": 8,
+      "dethroned_by": null,
+      "defeated": [
+        {
+          "scene": "Somewhere I Don't Belong",
+          "movie": "Eternal Sunshine of the Spotless Mind",
+          "date": "2026-09-30",
+          "url": "https://moviescenebattles.blogspot.com/2026/09/somewhere-i-dont-belong-vs-i-lied-to-you.html"
+        },
+        {
+          "scene": "Baraka Battle",
+          "movie": "Mortal Kombat II",
+          "date": "2026-10-01",
+          "url": "https://moviescenebattles.blogspot.com/2026/10/i-lied-to-you-vs-baraka-battle.html"
+        },
+        {
+          "scene": "Unlucky Licker",
+          "movie": "Resident Evil: Welcome to Raccoon City",
+          "date": "2026-10-05",
+          "url": "https://moviescenebattles.blogspot.com/2026/10/i-lied-to-you-vs-unlucky-licker.html"
+        },
+        {
+          "scene": "Mud Monster",
+          "movie": "The Brothers Grimm",
+          "date": "2026-10-05",
+          "url": "https://moviescenebattles.blogspot.com/2026/10/i-lied-to-you-vs-mud-monster.html"
+        },
+        {
+          "scene": "Horse Power",
+          "movie": "Venom: The Last Dance",
+          "date": "2026-10-06",
+          "url": "https://moviescenebattles.blogspot.com/2026/10/i-lied-to-you-vs-horse-power.html"
+        },
+        {
+          "scene": "Jammed Radar",
+          "movie": "Spaceballs",
+          "date": "2026-10-07",
+          "url": "https://moviescenebattles.blogspot.com/2026/10/i-lied-to-you-vs-jammed-radar.html"
+        },
+        {
+          "scene": "One Day More",
+          "movie": "Les Miserables",
+          "date": "2026-10-08",
+          "url": "https://moviescenebattles.blogspot.com/2026/10/i-lied-to-you-vs-one-day-more.html"
+        }
+      ],
+      "first_battle_url": "https://moviescenebattles.blogspot.com/2026/10/i-lied-to-you-vs-baraka-battle.html"
+    },
+    {
       "scene": "Wrecked",
       "movie": "Final Destination 2",
       "movie_year": 2003,
@@ -1238,77 +1363,24 @@
         }
       ],
       "first_battle_url": "https://moviescenebattles.blogspot.com/2025/12/out-of-bubblegum-vs-falling-with-style.html"
-    },
-    {
-      "scene": "Do You Count Holidays?",
-      "movie": "Scary Movie 3",
-      "movie_year": 2003,
-      "wins": 6,
-      "status": "dethroned",
-      "started_at": "2026-01-19",
-      "ended_at": "2026-01-28",
-      "days_on_top": 9,
-      "dethroned_by": {
-        "scene": "Friendly Wink",
-        "movie": "Anaconda"
-      },
-      "defeated": [
-        {
-          "scene": "Tunnel Tire Change",
-          "movie": "28 Days Later",
-          "date": "2026-01-19",
-          "url": "https://moviescenebattles.blogspot.com/2026/01/tunnel-tire-change-vs-do-you-count.html"
-        },
-        {
-          "scene": "Petey's Bad Song",
-          "movie": "Fantastic Mr. Fox",
-          "date": "2026-01-20",
-          "url": "https://moviescenebattles.blogspot.com/2026/01/do-you-count-holidays-vs-peteys-bad-song.html"
-        },
-        {
-          "scene": "Speech, Interrupted",
-          "movie": "Deep Blue Sea",
-          "date": "2026-01-21",
-          "url": "https://moviescenebattles.blogspot.com/2026/01/do-you-count-holidays-vs-speech.html"
-        },
-        {
-          "scene": "Shallow",
-          "movie": "A Star is Born",
-          "date": "2026-01-22",
-          "url": "https://moviescenebattles.blogspot.com/2026/01/do-you-count-holidays-vs-shallow.html"
-        },
-        {
-          "scene": "Summoning Song",
-          "movie": "I Am Dragon",
-          "date": "2026-01-25",
-          "url": "https://moviescenebattles.blogspot.com/2026/01/do-you-count-holidays-vs-summoning-song.html"
-        },
-        {
-          "scene": "Jai Jai Shivshankar",
-          "movie": "War",
-          "date": "2026-01-26",
-          "url": "https://moviescenebattles.blogspot.com/2026/01/do-you-count-holidays-vs-jai-jai.html"
-        }
-      ],
-      "first_battle_url": "https://moviescenebattles.blogspot.com/2026/01/do-you-count-holidays-vs-peteys-bad-song.html"
     }
   ],
   "reign_length_distribution": [
     {
       "wins": 1,
-      "reigns": 71
+      "reigns": 84
     },
     {
       "wins": 2,
-      "reigns": 30
+      "reigns": 37
     },
     {
       "wins": 3,
-      "reigns": 15
+      "reigns": 19
     },
     {
       "wins": 4,
-      "reigns": 10
+      "reigns": 11
     },
     {
       "wins": 5,
@@ -1320,45 +1392,45 @@
     },
     {
       "wins": 7,
-      "reigns": 9
+      "reigns": 10
     }
   ],
   "streak_survival": [
     {
       "wins_before_battle": 1,
-      "defenses": 142,
-      "held": 71,
-      "hold_rate": 50.0
+      "defenses": 169,
+      "held": 85,
+      "hold_rate": 50.3
     },
     {
       "wins_before_battle": 2,
-      "defenses": 71,
-      "held": 41,
-      "hold_rate": 57.7
+      "defenses": 84,
+      "held": 47,
+      "hold_rate": 56.0
     },
     {
       "wins_before_battle": 3,
-      "defenses": 41,
-      "held": 26,
-      "hold_rate": 63.4
+      "defenses": 47,
+      "held": 28,
+      "hold_rate": 59.6
     },
     {
       "wins_before_battle": 4,
-      "defenses": 26,
-      "held": 16,
-      "hold_rate": 61.5
+      "defenses": 28,
+      "held": 17,
+      "hold_rate": 60.7
     },
     {
       "wins_before_battle": 5,
-      "defenses": 16,
-      "held": 12,
-      "hold_rate": 75.0
+      "defenses": 17,
+      "held": 13,
+      "hold_rate": 76.5
     },
     {
       "wins_before_battle": 6,
-      "defenses": 12,
-      "held": 9,
-      "hold_rate": 75.0
+      "defenses": 13,
+      "held": 10,
+      "hold_rate": 76.9
     }
   ],
   "giant_killers": [
@@ -1444,6 +1516,16 @@
       "wins": 11,
       "losses": 2,
       "win_rate": 84.6,
+      "retired_scenes": 1
+    },
+    {
+      "movie": "Sinners",
+      "year": 2025,
+      "scenes": 2,
+      "battles": 12,
+      "wins": 11,
+      "losses": 1,
+      "win_rate": 91.7,
       "retired_scenes": 1
     },
     {
@@ -1547,6 +1629,16 @@
       "retired_scenes": 1
     },
     {
+      "movie": "Godzilla",
+      "year": 2014,
+      "scenes": 2,
+      "battles": 8,
+      "wins": 6,
+      "losses": 2,
+      "win_rate": 75.0,
+      "retired_scenes": 0
+    },
+    {
       "movie": "Final Destination 2",
       "year": 2003,
       "scenes": 1,
@@ -1565,45 +1657,25 @@
       "losses": 1,
       "win_rate": 85.7,
       "retired_scenes": 0
-    },
-    {
-      "movie": "They Live",
-      "year": 1988,
-      "scenes": 1,
-      "battles": 7,
-      "wins": 6,
-      "losses": 1,
-      "win_rate": 85.7,
-      "retired_scenes": 0
-    },
-    {
-      "movie": "Clueless",
-      "year": 1995,
-      "scenes": 2,
-      "battles": 7,
-      "wins": 5,
-      "losses": 2,
-      "win_rate": 71.4,
-      "retired_scenes": 0
     }
   ],
-  "movie_count": 303,
+  "movie_count": 347,
   "decades": [
     {
       "decade": "1930s",
       "movies": 6,
-      "battles": 12,
-      "wins": 5,
-      "losses": 6,
-      "win_rate": 45.5
+      "battles": 14,
+      "wins": 7,
+      "losses": 7,
+      "win_rate": 50.0
     },
     {
       "decade": "1940s",
-      "movies": 5,
-      "battles": 8,
-      "wins": 3,
-      "losses": 5,
-      "win_rate": 37.5
+      "movies": 7,
+      "battles": 12,
+      "wins": 5,
+      "losses": 7,
+      "win_rate": 41.7
     },
     {
       "decade": "1950s",
@@ -1615,59 +1687,59 @@
     },
     {
       "decade": "1960s",
-      "movies": 12,
-      "battles": 21,
+      "movies": 13,
+      "battles": 22,
       "wins": 9,
-      "losses": 12,
-      "win_rate": 42.9
+      "losses": 13,
+      "win_rate": 40.9
     },
     {
       "decade": "1970s",
-      "movies": 23,
-      "battles": 41,
-      "wins": 19,
-      "losses": 22,
-      "win_rate": 46.3
+      "movies": 27,
+      "battles": 51,
+      "wins": 23,
+      "losses": 28,
+      "win_rate": 45.1
     },
     {
       "decade": "1980s",
-      "movies": 49,
-      "battles": 114,
-      "wins": 65,
-      "losses": 49,
-      "win_rate": 57.0
+      "movies": 51,
+      "battles": 118,
+      "wins": 66,
+      "losses": 52,
+      "win_rate": 55.9
     },
     {
       "decade": "1990s",
-      "movies": 63,
-      "battles": 162,
-      "wins": 93,
-      "losses": 69,
-      "win_rate": 57.4
+      "movies": 67,
+      "battles": 174,
+      "wins": 100,
+      "losses": 74,
+      "win_rate": 57.5
     },
     {
       "decade": "2000s",
-      "movies": 65,
-      "battles": 146,
-      "wins": 74,
-      "losses": 72,
-      "win_rate": 50.7
+      "movies": 75,
+      "battles": 173,
+      "wins": 89,
+      "losses": 84,
+      "win_rate": 51.4
     },
     {
       "decade": "2010s",
-      "movies": 45,
-      "battles": 73,
-      "wins": 29,
-      "losses": 43,
-      "win_rate": 40.3
+      "movies": 57,
+      "battles": 98,
+      "wins": 41,
+      "losses": 55,
+      "win_rate": 42.7
     },
     {
       "decade": "2020s",
-      "movies": 29,
-      "battles": 54,
-      "wins": 21,
-      "losses": 33,
-      "win_rate": 38.9
+      "movies": 38,
+      "battles": 71,
+      "wins": 29,
+      "losses": 42,
+      "win_rate": 40.8
     }
   ],
   "cadence": {
@@ -1810,19 +1882,43 @@
       },
       {
         "month": "2026-09",
-        "actual": 3,
+        "actual": 21,
         "estimate": 18.7,
-        "delta": -15.7,
+        "delta": 2.3,
+        "is_partial": false,
+        "projected": null
+      },
+      {
+        "month": "2026-10",
+        "actual": 16,
+        "estimate": 18.7,
+        "delta": -2.7,
+        "is_partial": false,
+        "projected": null
+      },
+      {
+        "month": "2026-11",
+        "actual": 14,
+        "estimate": 18.3,
+        "delta": -4.3,
+        "is_partial": false,
+        "projected": null
+      },
+      {
+        "month": "2026-12",
+        "actual": 3,
+        "estimate": 17.0,
+        "delta": -14.0,
         "is_partial": true,
-        "projected": 22.0
+        "projected": 23.0
       }
     ],
     "next_month": {
-      "month": "2026-10",
-      "estimate": 18.7,
+      "month": "2027-01",
+      "estimate": 17.0,
       "basis": "trailing 3-month average of completed months"
     },
-    "mean_absolute_error": 3.33,
+    "mean_absolute_error": 3.29,
     "posting_weekdays": [
       "Mon",
       "Tue",
@@ -1833,23 +1929,23 @@
     "weekday": [
       {
         "day": "Mon",
-        "battles": 63
+        "battles": 74
       },
       {
         "day": "Tue",
-        "battles": 65
+        "battles": 76
       },
       {
         "day": "Wed",
-        "battles": 64
+        "battles": 74
       },
       {
         "day": "Thu",
-        "battles": 61
+        "battles": 70
       },
       {
         "day": "Fri",
-        "battles": 3
+        "battles": 4
       },
       {
         "day": "Sat",
@@ -1857,7 +1953,7 @@
       },
       {
         "day": "Sun",
-        "battles": 63
+        "battles": 72
       }
     ],
     "hour_of_day": [
@@ -1867,11 +1963,11 @@
       },
       {
         "hour": 6,
-        "battles": 15
+        "battles": 17
       },
       {
         "hour": 7,
-        "battles": 1
+        "battles": 2
       },
       {
         "hour": 9,
@@ -1887,15 +1983,15 @@
       },
       {
         "hour": 19,
-        "battles": 15
+        "battles": 17
       },
       {
         "hour": 20,
-        "battles": 73
+        "battles": 80
       },
       {
         "hour": 21,
-        "battles": 195
+        "battles": 234
       },
       {
         "hour": 22,
@@ -1903,210 +1999,210 @@
       }
     ],
     "busiest_hour": 21,
-    "share_in_busiest_hour": 61.1
+    "share_in_busiest_hour": 63.2
   },
   "momentum": {
     "window_days": 30,
     "recent": {
-      "start": "2026-08-05",
-      "end": "2026-09-03",
-      "battles": 18,
-      "decided_defenses": 16,
-      "upsets": 6,
-      "upset_rate": 37.5,
-      "avg_words": 86.33
+      "start": "2026-11-04",
+      "end": "2026-12-03",
+      "battles": 15,
+      "decided_defenses": 14,
+      "upsets": 9,
+      "upset_rate": 64.3,
+      "avg_words": 91.2
     },
     "prior": {
-      "start": "2026-07-06",
-      "end": "2026-08-04",
+      "start": "2026-10-05",
+      "end": "2026-11-03",
       "battles": 17,
-      "decided_defenses": 17,
+      "decided_defenses": 16,
       "upsets": 7,
-      "upset_rate": 41.2,
-      "avg_words": 104.35
+      "upset_rate": 43.8,
+      "avg_words": 85.24
     },
-    "battles_delta": 1,
-    "upset_rate_delta": -3.7
+    "battles_delta": -2,
+    "upset_rate_delta": 20.5
   },
   "recent_battles": [
     {
-      "title": "Slaps vs. The Bear",
-      "url": "https://moviescenebattles.blogspot.com/2026/09/slaps-vs-bear.html",
-      "date": "2026-09-03",
-      "champion": "Slaps",
-      "champion_movie": "Vivacious Lady",
-      "challenger": "The Bear",
-      "challenger_movie": "Annihilation",
-      "champion_wins_before": 1,
+      "title": "Do Not Go Gentle vs. The Tale of Krampus",
+      "url": "https://moviescenebattles.blogspot.com/2026/12/do-not-go-gentle-vs-tale-of-krampus.html",
+      "date": "2026-12-03",
+      "champion": "Do Not Go Gentle",
+      "champion_movie": "Interstellar",
+      "challenger": "The Tale of Krampus",
+      "challenger_movie": "Krampus",
+      "champion_wins_before": 2,
       "winner": null,
       "retired_champion": false
     },
     {
-      "title": "Blood Test vs. Slaps",
-      "url": "https://moviescenebattles.blogspot.com/2026/09/blood-test-vs-slaps.html",
-      "date": "2026-09-02",
-      "champion": "Blood Test",
-      "champion_movie": "The Thing",
-      "challenger": "Slaps",
-      "challenger_movie": "Vivacious Lady",
+      "title": "Do Not Go Gentle vs. Nasty Little Face",
+      "url": "https://moviescenebattles.blogspot.com/2026/12/do-not-go-gentle-vs-nasty-little-face.html",
+      "date": "2026-12-02",
+      "champion": "Do Not Go Gentle",
+      "champion_movie": "Interstellar",
+      "challenger": "Nasty Little Face",
+      "challenger_movie": "The Man Who Came to Dinner",
       "champion_wins_before": 1,
-      "winner": "Slaps",
+      "winner": "Do Not Go Gentle",
       "retired_champion": false
     },
     {
-      "title": "I Will Always Love You vs. Blood Test",
-      "url": "https://moviescenebattles.blogspot.com/2026/09/i-will-always-love-you-vs-blood-test.html",
-      "date": "2026-09-01",
-      "champion": "I Will Always Love You",
-      "champion_movie": "The Best Little Whorehouse in Texas",
-      "challenger": "Blood Test",
-      "challenger_movie": "The Thing",
-      "champion_wins_before": 3,
-      "winner": "Blood Test",
+      "title": "That's How You Know vs. Do Not Go Gentle",
+      "url": "https://moviescenebattles.blogspot.com/2026/12/thats-how-you-know-vs-do-not-go-gentle.html",
+      "date": "2026-12-01",
+      "champion": "That's How You Know",
+      "champion_movie": "Enchanted",
+      "challenger": "Do Not Go Gentle",
+      "challenger_movie": "Interstellar",
+      "champion_wins_before": 1,
+      "winner": "Do Not Go Gentle",
       "retired_champion": false
     },
     {
-      "title": "I Will Always Love You vs. Singin' in the Rain",
-      "url": "https://moviescenebattles.blogspot.com/2026/08/i-will-always-love-you-vs-singin-in-rain.html",
-      "date": "2026-08-30",
-      "champion": "I Will Always Love You",
-      "champion_movie": "The Best Little Whorehouse in Texas",
-      "challenger": "Singin' in the Rain",
-      "challenger_movie": "Singin' in the Rain",
+      "title": "Church Fight vs. That's How You Know",
+      "url": "https://moviescenebattles.blogspot.com/2026/11/church-fight-vs-thats-how-you-know.html",
+      "date": "2026-11-30",
+      "champion": "Church Fight",
+      "champion_movie": "Final Fantasy VII: Advent Children",
+      "challenger": "That's How You Know",
+      "challenger_movie": "Enchanted",
       "champion_wins_before": 2,
-      "winner": "I Will Always Love You",
+      "winner": "That's How You Know",
       "retired_champion": false
     },
     {
-      "title": "I Will Always Love You vs. Toxic Love",
-      "url": "https://moviescenebattles.blogspot.com/2026/08/i-will-always-love-you-vs-toxic-love.html",
-      "date": "2026-08-26",
-      "champion": "I Will Always Love You",
-      "champion_movie": "The Best Little Whorehouse in Texas",
-      "challenger": "Toxic Love",
-      "challenger_movie": "Fern Gully: The Last Rainforest",
+      "title": "Church Fight vs. Church Brawl",
+      "url": "https://moviescenebattles.blogspot.com/2026/11/church-fight-vs-church-brawl.html",
+      "date": "2026-11-29",
+      "champion": "Church Fight",
+      "champion_movie": "Final Fantasy VII: Advent Children",
+      "challenger": "Church Brawl",
+      "challenger_movie": "Kingsman: The Secret Service",
       "champion_wins_before": 1,
-      "winner": "I Will Always Love You",
+      "winner": "Church Fight",
       "retired_champion": false
     },
     {
-      "title": "Mer-Man vs. I Will Always Love You",
-      "url": "https://moviescenebattles.blogspot.com/2026/08/mer-man-vs-i-will-always-love-you.html",
-      "date": "2026-08-25",
-      "champion": "Mer-Man",
-      "champion_movie": "Zoolander",
-      "challenger": "I Will Always Love You",
-      "challenger_movie": "The Best Little Whorehouse in Texas",
-      "champion_wins_before": 1,
-      "winner": "I Will Always Love You",
-      "retired_champion": false
-    },
-    {
-      "title": "First Person vs. Mer-Man",
-      "url": "https://moviescenebattles.blogspot.com/2026/08/first-person-vs-mer-man.html",
-      "date": "2026-08-24",
-      "champion": "First Person",
-      "champion_movie": "Doom",
-      "challenger": "Mer-Man",
-      "challenger_movie": "Zoolander",
+      "title": "The Legend of Hanzo vs. Church Fight",
+      "url": "https://moviescenebattles.blogspot.com/2026/11/the-legend-of-hanzo-vs-church-fight.html",
+      "date": "2026-11-22",
+      "champion": "The Legend of Hanzo",
+      "champion_movie": "Kubo and the Two Strings",
+      "challenger": "Church Fight",
+      "challenger_movie": "Final Fantasy VII: Advent Children",
       "champion_wins_before": 3,
-      "winner": "Mer-Man",
+      "winner": "Church Fight",
       "retired_champion": false
     },
     {
-      "title": "First Person vs. Everybody Wants Some!!",
-      "url": "https://moviescenebattles.blogspot.com/2026/08/first-person-vs-everybody-wants-some.html",
-      "date": "2026-08-23",
-      "champion": "First Person",
-      "champion_movie": "Doom",
-      "challenger": "Everybody Wants Some!!",
-      "challenger_movie": "Better Off Dead",
+      "title": "The Legend of Hanzo vs. Titanoboa Visit",
+      "url": "https://moviescenebattles.blogspot.com/2026/11/the-legend-of-hanzo-vs-titanoboa-visit.html",
+      "date": "2026-11-19",
+      "champion": "The Legend of Hanzo",
+      "champion_movie": "Kubo and the Two Strings",
+      "challenger": "Titanoboa Visit",
+      "challenger_movie": "The End of Oak Street",
       "champion_wins_before": 2,
-      "winner": "First Person",
+      "winner": "The Legend of Hanzo",
       "retired_champion": false
     },
     {
-      "title": "First Person vs. Dogfight",
-      "url": "https://moviescenebattles.blogspot.com/2026/08/first-person-vs-dogfight.html",
-      "date": "2026-08-19",
-      "champion": "First Person",
-      "champion_movie": "Doom",
-      "challenger": "Dogfight",
-      "challenger_movie": "Hulk",
+      "title": "The Legend of Hanzo vs. Gobble Gobble",
+      "url": "https://moviescenebattles.blogspot.com/2026/11/the-legend-of-hanzo-vs-gobble-gobble.html",
+      "date": "2026-11-18",
+      "champion": "The Legend of Hanzo",
+      "champion_movie": "Kubo and the Two Strings",
+      "challenger": "Gobble Gobble",
+      "challenger_movie": "Gigli",
       "champion_wins_before": 1,
-      "winner": "First Person",
+      "winner": "The Legend of Hanzo",
       "retired_champion": false
     },
     {
-      "title": "Horror Remakes vs. First Person",
-      "url": "https://moviescenebattles.blogspot.com/2026/08/horror-remakes-vs-first-person.html",
-      "date": "2026-08-18",
-      "champion": "Horror Remakes",
-      "champion_movie": "Scream 4",
-      "challenger": "First Person",
-      "challenger_movie": "Doom",
+      "title": "Happy Birthday! vs. The Legend of Hanzo",
+      "url": "https://moviescenebattles.blogspot.com/2026/11/happy-birthday-vs-legend-of-hanzo.html",
+      "date": "2026-11-17",
+      "champion": "Happy Birthday!",
+      "champion_movie": "Uncle Buck",
+      "challenger": "The Legend of Hanzo",
+      "challenger_movie": "Kubo and the Two Strings",
       "champion_wins_before": 1,
-      "winner": "First Person",
+      "winner": "The Legend of Hanzo",
       "retired_champion": false
     },
     {
-      "title": "Folding a Child vs Horror Remakes",
-      "url": "https://moviescenebattles.blogspot.com/2026/08/folding-child-vs-horror-remakes.html",
-      "date": "2026-08-17",
-      "champion": "Folding a Child",
-      "champion_movie": "Mr. Vampire III",
-      "challenger": "Horror Remakes",
-      "challenger_movie": "Scream 4",
+      "title": "Joyful Joyful vs. Happy Birthday!",
+      "url": "https://moviescenebattles.blogspot.com/2026/11/joyful-joyful-vs-happy-birthday.html",
+      "date": "2026-11-16",
+      "champion": "Joyful Joyful",
+      "champion_movie": "Sister Act 2: Back in the Habit",
+      "challenger": "Happy Birthday!",
+      "challenger_movie": "Uncle Buck",
       "champion_wins_before": 1,
-      "winner": "Horror Remakes",
+      "winner": "Happy Birthday!",
       "retired_champion": false
     },
     {
-      "title": "Folding a Child vs. Three Shells",
-      "url": "https://moviescenebattles.blogspot.com/2026/08/folding-child-vs-three-shells.html",
-      "date": "2026-08-16",
-      "champion": "Folding a Child",
-      "champion_movie": "Mr. Vampire III",
-      "challenger": "Three Shells",
-      "challenger_movie": "Demolition Man",
-      "champion_wins_before": 0,
-      "winner": "Folding a Child",
+      "title": "After Today vs. Joyful Joyful",
+      "url": "https://moviescenebattles.blogspot.com/2026/11/after-today-vs-joyful-joyful.html",
+      "date": "2026-11-15",
+      "champion": "After Today",
+      "champion_movie": "A Goofy Movie",
+      "challenger": "Joyful Joyful",
+      "challenger_movie": "Sister Act 2: Back in the Habit",
+      "champion_wins_before": 2,
+      "winner": "Joyful Joyful",
       "retired_champion": false
     },
     {
-      "title": "Flames on the Side of My Face vs. Skidsteer Battle",
-      "url": "https://moviescenebattles.blogspot.com/2026/08/flames-on-side-of-my-face-vs-skidsteer.html",
-      "date": "2026-08-13",
-      "champion": "Flames on the Side of My Face",
-      "champion_movie": "Clue",
-      "challenger": "Skidsteer Battle",
-      "challenger_movie": "Carnosaur",
-      "champion_wins_before": 6,
-      "winner": "Flames on the Side of My Face",
-      "retired_champion": true
-    },
-    {
-      "title": "Flames on the Side of My Face vs. The Girls of Rock and Roll",
-      "url": "https://moviescenebattles.blogspot.com/2026/08/flames-on-side-of-my-face-vs-girls-of.html",
-      "date": "2026-08-12",
-      "champion": "Flames on the Side of My Face",
-      "champion_movie": "Clue",
-      "challenger": "The Girls of Rock and Roll",
-      "challenger_movie": "The Chipmunk Adventure",
-      "champion_wins_before": 5,
-      "winner": "Flames on the Side of My Face",
+      "title": "After Today vs. I'm Just Ken",
+      "url": "https://moviescenebattles.blogspot.com/2026/11/after-today-vs-im-just-ken.html",
+      "date": "2026-11-10",
+      "champion": "After Today",
+      "champion_movie": "A Goofy Movie",
+      "challenger": "I'm Just Ken",
+      "challenger_movie": "Barbie",
+      "champion_wins_before": 1,
+      "winner": "After Today",
       "retired_champion": false
     },
     {
-      "title": "Flames on the Side of My Face vs. Double Dents",
-      "url": "https://moviescenebattles.blogspot.com/2026/08/flames-on-side-of-my-face-vs-double.html",
-      "date": "2026-08-11",
-      "champion": "Flames on the Side of My Face",
-      "champion_movie": "Clue",
-      "challenger": "Double Dents",
-      "challenger_movie": "Meet Joe Black",
-      "champion_wins_before": 4,
-      "winner": "Flames on the Side of My Face",
+      "title": "Blue Tsunami vs. After Today",
+      "url": "https://moviescenebattles.blogspot.com/2026/11/blue-tsunami-vs-after-today.html",
+      "date": "2026-11-09",
+      "champion": "Blue Tsunami",
+      "champion_movie": "The Day After Tomorrow",
+      "challenger": "After Today",
+      "challenger_movie": "A Goofy Movie",
+      "champion_wins_before": 1,
+      "winner": "After Today",
+      "retired_champion": false
+    },
+    {
+      "title": "The Final Audition vs. Blue Tsunami",
+      "url": "https://moviescenebattles.blogspot.com/2026/11/the-final-audition-vs-blue-tsunami.html",
+      "date": "2026-11-05",
+      "champion": "The Final Audition",
+      "champion_movie": "Save the Last Dance",
+      "challenger": "Blue Tsunami",
+      "challenger_movie": "The Day After Tomorrow",
+      "champion_wins_before": 1,
+      "winner": "Blue Tsunami",
+      "retired_champion": false
+    },
+    {
+      "title": "Dance Battle vs. The Final Audition",
+      "url": "https://moviescenebattles.blogspot.com/2026/11/dance-battle-vs-final-audition.html",
+      "date": "2026-11-04",
+      "champion": "Dance Battle",
+      "champion_movie": "American Wedding",
+      "challenger": "The Final Audition",
+      "challenger_movie": "Save the Last Dance",
+      "champion_wins_before": 1,
+      "winner": "The Final Audition",
       "retired_champion": false
     }
   ],
@@ -2140,6 +2236,21 @@
       "title": "Holiday break",
       "url": "https://moviescenebattles.blogspot.com/2025/12/holiday-break.html",
       "published_at": "2025-12-19 06:09:00-08:00"
+    },
+    {
+      "title": "Vacation!",
+      "url": "https://moviescenebattles.blogspot.com/2026/10/vacation.html",
+      "published_at": "2026-10-11 21:24:24.931000-07:00"
+    },
+    {
+      "title": "Technical Difficulties!",
+      "url": "https://moviescenebattles.blogspot.com/2026/11/technical-difficulties.html",
+      "published_at": "2026-11-08 20:46:30.985000-08:00"
+    },
+    {
+      "title": "Problems again",
+      "url": "https://moviescenebattles.blogspot.com/2026/11/problems-again.html",
+      "published_at": "2026-11-11 22:00:29.830000-08:00"
     }
   ]
 }
